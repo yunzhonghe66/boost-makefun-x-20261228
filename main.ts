@@ -46,4 +46,4 @@ for (const post of posts) {
 
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "POSTS.json"), JSON.stringify({ posts }, null, 2) + "\n");
-console.log(`accepted ${posts.length} post address(es) for this round`);
+console.log(`accepted ${posts.length} distinct post address(es) for the 28 December round`);
